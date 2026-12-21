@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Dokumentation
+    url: https://github.com/Felixstro-dev/webuntis-timetable-card#readme
+    about: README mit Installation, Konfiguration und Fehlerbehebung.
+  - name: Sicherheitslücke melden
+    url: https://github.com/Felixstro-dev/webuntis-timetable-card/security/advisories/new
+    about: Bitte nicht öffentlich als Issue – nutze GitHub Security Advisories.

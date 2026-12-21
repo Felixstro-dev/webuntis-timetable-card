@@ -1,0 +1,67 @@
+name: Bug report
+description: Etwas funktioniert nicht wie erwartet
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke für den Bericht! Bitte **keine echten Namen, Geräte-IDs oder Screenshots mit persönlichen Daten** einfügen – fiktive Beispiele reichen.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: Was ist passiert?
+      description: Erwartetes Verhalten und tatsächliches Verhalten.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Schritte zum Nachstellen
+      placeholder: |
+        1. Dashboard öffnen …
+        2. Auf … tippen …
+        3. Fehler erscheint …
+    validations:
+      required: true
+  - type: textarea
+    id: config
+    attributes:
+      label: Kartenkonfiguration (anonymisiert)
+      description: YAML mit fiktiven Namen/Geräte-IDs.
+      render: yaml
+  - type: input
+    id: card-version
+    attributes:
+      label: Kartenversion
+      placeholder: "1.2.0"
+    validations:
+      required: true
+  - type: input
+    id: ha-version
+    attributes:
+      label: Home-Assistant-Version
+      placeholder: "2026.12"
+    validations:
+      required: true
+  - type: dropdown
+    id: layout
+    attributes:
+      label: Ansicht
+      options:
+        - Zeitplan (Zeitachse)
+        - Listenansicht (Agenda)
+        - Visueller Editor
+        - Andere
+  - type: textarea
+    id: logs
+    attributes:
+      label: Konsolenfehler (Browser-Konsole)
+      render: shell
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Datenschutz
+      options:
+        - label: Ich habe persönliche Daten (Namen, Geräte-IDs, Entitäten) entfernt.
+          required: true

@@ -1,0 +1,26 @@
+# Komplette Dashboard-Ansicht im YAML-Editor eines Dashboards.
+# Die Karte bringt ihr eigenes Theme mit und nutzt die volle Breite
+# (column_span: 4 bei max_columns: 4) für alle Kinder nebeneinander.
+title: Stundenplan
+path: stundenplan
+type: sections
+max_columns: 4
+sections:
+  - type: grid
+    column_span: 4
+    cards:
+      - type: custom:webuntis-timetable-card
+        title: Familien-Stundenplan
+        children:
+          - name: Mia
+            device_id: 0a1b2c3d4e5f60718293a4b5c6d7e8f9
+            messages_entity: calendar.mia_untis_prufungen
+            accent: "#f59e0b"
+          - name: Lea
+            device_id: 1f2e3d4c5b6a79880716253443526170
+            messages_entity: calendar.lea_untis_prufungen
+            accent: "#10b981"
+          - name: Jonas
+            device_id: 9e8d7c6b5a4938271605142332415060
+            messages_entity: calendar.jonas_untis_prufungen
+            accent: "#8b5cf6"

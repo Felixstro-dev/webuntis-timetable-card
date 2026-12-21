@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>WebUntis Timetable Card – Demo</title>
+    <style>
+      :root {
+        color-scheme: dark;
+      }
+      body {
+        margin: 0;
+        padding: 24px 16px 48px;
+        background: #0b0f14;
+        font-family: "Inter", system-ui, sans-serif;
+      }
+      .wrap {
+        max-width: 1400px;
+        margin: 0 auto;
+      }
+      h1 {
+        margin: 0 0 16px;
+        color: #e5edf5;
+        font-size: 18px;
+        font-weight: 700;
+      }
+      p.hint {
+        margin: 0 0 20px;
+        color: #8c9aab;
+        font-size: 13px;
+        line-height: 1.5;
+      }
+      webuntis-timetable-card {
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <h1>WebUntis Timetable Card – Demo</h1>
+      <p class="hint">
+        Fiktive Daten (Mia, Lea, Jonas) für die Woche 21.–25.12.2026. Die Karte
+        lädt den gebauten Stand aus <code>dist/</code>; nach Änderungen also
+        zuerst <code>bun run build</code> ausführen und die Seite über einen
+        lokalen Webserver öffnen (Module funktionieren nicht per <code>file://</code>).
+      </p>
+      <webuntis-timetable-card id="demo-card"></webuntis-timetable-card>
+    </div>
+    <script type="module" src="../dist/webuntis-timetable-card.js"></script>
+    <script type="module" src="./demo.js"></script>
+  </body>
+</html>

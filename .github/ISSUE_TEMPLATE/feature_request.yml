@@ -1,0 +1,39 @@
+name: Feature request
+description: Eine Idee oder Verbesserung für die Karte
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Bitte beschreibe zuerst das Problem, das gelöst werden soll – die gewünschte Lösung ist trotzdem willkommen.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Welches Problem soll gelöst werden?
+  - type: textarea
+    id: solution
+    attributes:
+      label: Gewünschte Lösung
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternativen oder Workarounds
+  - type: dropdown
+    id: area
+    attributes:
+      label: Bereich
+      options:
+        - Darstellung / Layout
+        - Bedienung / Barrierefreiheit
+        - Daten / Erkennung
+        - Editor / Konfiguration
+        - Dokumentation
+        - Andere
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Umfang
+      options:
+        - label: Die Lösung sollte ohne neues Backend / ohne neue Integration funktionieren.
+        - label: Ich kann bei der Umsetzung oder beim Testen helfen.

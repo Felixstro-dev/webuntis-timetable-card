@@ -1,0 +1,2433 @@
+{
+  "note": "Fiktive Demo-Daten (Woche 2026-12-21)",
+  "children": [
+    {
+      "name": "Mia",
+      "deviceId": "0a1b2c3d4e5f60718293a4b5c6d7e8f9",
+      "avatar": "M",
+      "accent": "#f59e0b",
+      "messagesEntity": "calendar.mia_untis_prufungen",
+      "timetable": {
+        "format": 1,
+        "errors": [],
+        "days": [
+          {
+            "date": "2026-12-21",
+            "resourceType": "CLASS",
+            "gridEntries": [
+              {
+                "ids": [
+                  1600000
+                ],
+                "duration": {
+                  "start": "2026-12-21T07:45:00.000+01:00",
+                  "end": "2026-12-21T08:30:00.000+01:00"
+                },
+                "type": "NORMAL_TEACHING_PERIOD",
+                "status": "CANCELLED",
+                "statusDetail": null,
+                "name": null,
+                "layoutStartPosition": 0,
+                "layoutWidth": 1000,
+                "color": "4a91c4",
+                "notesAll": null,
+                "icons": [],
+                "texts": [],
+                "lessonText": null,
+                "lessonInfo": null,
+                "substitutionText": "",
+                "userName": null,
+                "moved": null,
+                "durationTotal": null,
+                "link": null,
+                "position1": [
+                  {
+                    "current": {
+                      "type": "TEACHER",
+                      "status": "REGULAR",
+                      "longName": "Brandt",
+                      "shortName": "Brandt",
+                      "displayName": "Brandt",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position2": [
+                  {
+                    "current": {
+                      "type": "SUBJECT",
+                      "status": "REGULAR",
+                      "longName": "Deutsch",
+                      "shortName": "Deutsch",
+                      "displayName": "Deutsch",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ]
+              },
+              {
+                "ids": [
+                  1600001
+                ],
+                "duration": {
+                  "start": "2026-12-21T08:35:00.000+01:00",
+                  "end": "2026-12-21T09:20:00.000+01:00"
+                },
+                "type": "NORMAL_TEACHING_PERIOD",
+                "status": "REGULAR",
+                "statusDetail": null,
+                "name": null,
+                "layoutStartPosition": 0,
+                "layoutWidth": 1000,
+                "color": "4a91c4",
+                "notesAll": null,
+                "icons": [],
+                "texts": [],
+                "lessonText": null,
+                "lessonInfo": null,
+                "substitutionText": "",
+                "userName": null,
+                "moved": null,
+                "durationTotal": null,
+                "link": null,
+                "position1": [
+                  {
+                    "current": {
+                      "type": "TEACHER",
+                      "status": "REGULAR",
+                      "longName": "Brandt",
+                      "shortName": "Brandt",
+                      "displayName": "Brandt",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position2": [
+                  {
+                    "current": {
+                      "type": "SUBJECT",
+                      "status": "REGULAR",
+                      "longName": "Sachunterricht",
+                      "shortName": "Sachu",
+                      "displayName": "Sachunterricht",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position3": [
+                  {
+                    "current": {
+                      "type": "ROOM",
+                      "status": "REGULAR",
+                      "longName": "Klassenraum 3d",
+                      "shortName": "Klass",
+                      "displayName": "Klassenraum 3d",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ]
+              },
+              {
+                "ids": [
+                  1600002
+                ],
+                "duration": {
+                  "start": "2026-12-21T09:35:00.000+01:00",
+                  "end": "2026-12-21T12:55:00.000+01:00"
+                },
+                "type": "EVENT",
+                "status": "CHANGED",
+                "statusDetail": null,
+                "name": null,
+                "layoutStartPosition": 0,
+                "layoutWidth": 1000,
+                "color": "4a91c4",
+                "notesAll": null,
+                "icons": [],
+                "texts": [
+                  {
+                    "type": "LESSON_INFO",
+                    "text": "Weihnachtstheater"
+                  }
+                ],
+                "lessonText": null,
+                "lessonInfo": "Weihnachtstheater",
+                "substitutionText": "",
+                "userName": null,
+                "moved": null,
+                "durationTotal": null,
+                "link": null,
+                "position1": [
+                  {
+                    "current": {
+                      "type": "TEACHER",
+                      "status": "REGULAR",
+                      "longName": "Brandt",
+                      "shortName": "Brandt",
+                      "displayName": "Brandt",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position2": [
+                  {
+                    "current": {
+                      "type": "INFO",
+                      "status": "REGULAR",
+                      "longName": "Weihnachtstheater",
+                      "shortName": "Weihn",
+                      "displayName": "Weihnachtstheater",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ]
+              },
+              {
+                "ids": [
+                  1600003
+                ],
+                "duration": {
+                  "start": "2026-12-21T09:35:00.000+01:00",
+                  "end": "2026-12-21T11:05:00.000+01:00"
+                },
+                "type": "NORMAL_TEACHING_PERIOD",
+                "status": "CANCELLED",
+                "statusDetail": null,
+                "name": null,
+                "layoutStartPosition": 0,
+                "layoutWidth": 1000,
+                "color": "4a91c4",
+                "notesAll": null,
+                "icons": [],
+                "texts": [],
+                "lessonText": null,
+                "lessonInfo": null,
+                "substitutionText": "",
+                "userName": null,
+                "moved": null,
+                "durationTotal": null,
+                "link": null,
+                "position1": [
+                  {
+                    "current": {
+                      "type": "TEACHER",
+                      "status": "REGULAR",
+                      "longName": "Braun",
+                      "shortName": "Braun",
+                      "displayName": "Braun",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position2": [
+                  {
+                    "current": {
+                      "type": "SUBJECT",
+                      "status": "REGULAR",
+                      "longName": "Englisch",
+                      "shortName": "Englisch",
+                      "displayName": "Englisch",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ]
+              },
+              {
+                "ids": [
+                  1600004
+                ],
+                "duration": {
+                  "start": "2026-12-21T11:20:00.000+01:00",
+                  "end": "2026-12-21T12:05:00.000+01:00"
+                },
+                "type": "NORMAL_TEACHING_PERIOD",
+                "status": "CANCELLED",
+                "statusDetail": null,
+                "name": null,
+                "layoutStartPosition": 0,
+                "layoutWidth": 1000,
+                "color": "4a91c4",
+                "notesAll": null,
+                "icons": [],
+                "texts": [],
+                "lessonText": null,
+                "lessonInfo": null,
+                "substitutionText": "",
+                "userName": null,
+                "moved": null,
+                "durationTotal": null,
+                "link": null,
+                "position1": [
+                  {
+                    "current": {
+                      "type": "TEACHER",
+                      "status": "REGULAR",
+                      "longName": "Brandt",
+                      "shortName": "Brandt",
+                      "displayName": "Brandt",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position2": [
+                  {
+                    "current": {
+                      "type": "SUBJECT",
+                      "status": "REGULAR",
+                      "longName": "Mathematik",
+                      "shortName": "Mathe",
+                      "displayName": "Mathematik",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position3": [
+                  {
+                    "current": {
+                      "type": "ROOM",
+                      "status": "REGULAR",
+                      "longName": "Klassenraum 3d",
+                      "shortName": "Klass",
+                      "displayName": "Klassenraum 3d",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ]
+              }
+            ],
+            "backEntries": [],
+            "dayEntries": []
+          },
+          {
+            "date": "2026-12-22",
+            "resourceType": "CLASS",
+            "gridEntries": [
+              {
+                "ids": [
+                  1600005
+                ],
+                "duration": {
+                  "start": "2026-12-22T08:35:00.000+01:00",
+                  "end": "2026-12-22T09:20:00.000+01:00"
+                },
+                "type": "NORMAL_TEACHING_PERIOD",
+                "status": "REGULAR",
+                "statusDetail": null,
+                "name": null,
+                "layoutStartPosition": 0,
+                "layoutWidth": 1000,
+                "color": "4a91c4",
+                "notesAll": null,
+                "icons": [],
+                "texts": [],
+                "lessonText": null,
+                "lessonInfo": null,
+                "substitutionText": "",
+                "userName": null,
+                "moved": null,
+                "durationTotal": null,
+                "link": null,
+                "position1": [
+                  {
+                    "current": {
+                      "type": "TEACHER",
+                      "status": "REGULAR",
+                      "longName": "Brandt",
+                      "shortName": "Brandt",
+                      "displayName": "Brandt",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position2": [
+                  {
+                    "current": {
+                      "type": "SUBJECT",
+                      "status": "REGULAR",
+                      "longName": "Mathematik",
+                      "shortName": "Mathe",
+                      "displayName": "Mathematik",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position3": [
+                  {
+                    "current": {
+                      "type": "ROOM",
+                      "status": "REGULAR",
+                      "longName": "Klassenraum 3d",
+                      "shortName": "Klass",
+                      "displayName": "Klassenraum 3d",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ]
+              },
+              {
+                "ids": [
+                  1600006
+                ],
+                "duration": {
+                  "start": "2026-12-22T09:35:00.000+01:00",
+                  "end": "2026-12-22T10:20:00.000+01:00"
+                },
+                "type": "NORMAL_TEACHING_PERIOD",
+                "status": "REGULAR",
+                "statusDetail": null,
+                "name": null,
+                "layoutStartPosition": 0,
+                "layoutWidth": 1000,
+                "color": "4a91c4",
+                "notesAll": null,
+                "icons": [],
+                "texts": [],
+                "lessonText": null,
+                "lessonInfo": null,
+                "substitutionText": "",
+                "userName": null,
+                "moved": null,
+                "durationTotal": null,
+                "link": null,
+                "position1": [
+                  {
+                    "current": {
+                      "type": "TEACHER",
+                      "status": "REGULAR",
+                      "longName": "Brandt",
+                      "shortName": "Brandt",
+                      "displayName": "Brandt",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position2": [
+                  {
+                    "current": {
+                      "type": "SUBJECT",
+                      "status": "REGULAR",
+                      "longName": "Deutsch",
+                      "shortName": "Deutsch",
+                      "displayName": "Deutsch",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position3": [
+                  {
+                    "current": {
+                      "type": "ROOM",
+                      "status": "REGULAR",
+                      "longName": "Klassenraum 3d",
+                      "shortName": "Klass",
+                      "displayName": "Klassenraum 3d",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ]
+              },
+              {
+                "ids": [
+                  1600007
+                ],
+                "duration": {
+                  "start": "2026-12-22T10:20:00.000+01:00",
+                  "end": "2026-12-22T11:05:00.000+01:00"
+                },
+                "type": "NORMAL_TEACHING_PERIOD",
+                "status": "REGULAR",
+                "statusDetail": null,
+                "name": null,
+                "layoutStartPosition": 0,
+                "layoutWidth": 1000,
+                "color": "4a91c4",
+                "notesAll": null,
+                "icons": [],
+                "texts": [],
+                "lessonText": null,
+                "lessonInfo": null,
+                "substitutionText": "",
+                "userName": null,
+                "moved": null,
+                "durationTotal": null,
+                "link": null,
+                "position1": [
+                  {
+                    "current": {
+                      "type": "TEACHER",
+                      "status": "REGULAR",
+                      "longName": "Beck",
+                      "shortName": "Beck",
+                      "displayName": "Beck",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position2": [
+                  {
+                    "current": {
+                      "type": "SUBJECT",
+                      "status": "REGULAR",
+                      "longName": "Bewegung Spiel und Sport",
+                      "shortName": "Beweg",
+                      "displayName": "Bewegung Spiel und Sport",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position3": [
+                  {
+                    "current": {
+                      "type": "ROOM",
+                      "status": "REGULAR",
+                      "longName": "Sporthalle",
+                      "shortName": "Sport",
+                      "displayName": "Sporthalle",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ]
+              },
+              {
+                "ids": [
+                  1600008
+                ],
+                "duration": {
+                  "start": "2026-12-22T11:20:00.000+01:00",
+                  "end": "2026-12-22T12:05:00.000+01:00"
+                },
+                "type": "NORMAL_TEACHING_PERIOD",
+                "status": "REGULAR",
+                "statusDetail": null,
+                "name": null,
+                "layoutStartPosition": 0,
+                "layoutWidth": 1000,
+                "color": "4a91c4",
+                "notesAll": null,
+                "icons": [],
+                "texts": [],
+                "lessonText": null,
+                "lessonInfo": null,
+                "substitutionText": "",
+                "userName": null,
+                "moved": null,
+                "durationTotal": null,
+                "link": null,
+                "position1": [
+                  {
+                    "current": {
+                      "type": "TEACHER",
+                      "status": "REGULAR",
+                      "longName": "Brandt",
+                      "shortName": "Brandt",
+                      "displayName": "Brandt",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position2": [
+                  {
+                    "current": {
+                      "type": "SUBJECT",
+                      "status": "REGULAR",
+                      "longName": "Sachunterricht",
+                      "shortName": "Sachu",
+                      "displayName": "Sachunterricht",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position3": [
+                  {
+                    "current": {
+                      "type": "ROOM",
+                      "status": "REGULAR",
+                      "longName": "Klassenraum 3d",
+                      "shortName": "Klass",
+                      "displayName": "Klassenraum 3d",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ]
+              },
+              {
+                "ids": [
+                  1600009
+                ],
+                "duration": {
+                  "start": "2026-12-22T12:10:00.000+01:00",
+                  "end": "2026-12-22T12:55:00.000+01:00"
+                },
+                "type": "EVENT",
+                "status": "CHANGED",
+                "statusDetail": null,
+                "name": null,
+                "layoutStartPosition": 0,
+                "layoutWidth": 1000,
+                "color": "4a91c4",
+                "notesAll": null,
+                "icons": [],
+                "texts": [
+                  {
+                    "type": "LESSON_INFO",
+                    "text": "Schulschluss"
+                  }
+                ],
+                "lessonText": null,
+                "lessonInfo": "Schulschluss",
+                "substitutionText": "",
+                "userName": null,
+                "moved": null,
+                "durationTotal": null,
+                "link": null,
+                "position1": [
+                  {
+                    "current": {
+                      "type": "INFO",
+                      "status": "REGULAR",
+                      "longName": "Schulschluss",
+                      "shortName": "Schul",
+                      "displayName": "Schulschluss",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ]
+              },
+              {
+                "ids": [
+                  1600010
+                ],
+                "duration": {
+                  "start": "2026-12-22T12:10:00.000+01:00",
+                  "end": "2026-12-22T12:55:00.000+01:00"
+                },
+                "type": "NORMAL_TEACHING_PERIOD",
+                "status": "CANCELLED",
+                "statusDetail": null,
+                "name": null,
+                "layoutStartPosition": 0,
+                "layoutWidth": 1000,
+                "color": "4a91c4",
+                "notesAll": null,
+                "icons": [],
+                "texts": [],
+                "lessonText": null,
+                "lessonInfo": null,
+                "substitutionText": "",
+                "userName": null,
+                "moved": null,
+                "durationTotal": null,
+                "link": null,
+                "position1": [
+                  {
+                    "current": {
+                      "type": "TEACHER",
+                      "status": "REGULAR",
+                      "longName": "Brandt",
+                      "shortName": "Brandt",
+                      "displayName": "Brandt",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position2": [
+                  {
+                    "current": {
+                      "type": "SUBJECT",
+                      "status": "REGULAR",
+                      "longName": "Musik",
+                      "shortName": "Musik",
+                      "displayName": "Musik",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position3": [
+                  {
+                    "current": {
+                      "type": "ROOM",
+                      "status": "REGULAR",
+                      "longName": "Klassenraum 3d",
+                      "shortName": "Klass",
+                      "displayName": "Klassenraum 3d",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ]
+              }
+            ],
+            "backEntries": [],
+            "dayEntries": []
+          },
+          {
+            "date": "2026-12-23",
+            "resourceType": "CLASS",
+            "gridEntries": [],
+            "backEntries": [
+              {
+                "type": "HOLIDAY",
+                "statusDetail": "NOT_BOOKABLE",
+                "shortName": "Ferien2",
+                "longName": "20.12.2025-20.12.2025",
+                "start": "2026-12-23T00:00",
+                "end": "2026-12-23T23:59:59"
+              }
+            ],
+            "dayEntries": []
+          },
+          {
+            "date": "2026-12-24",
+            "resourceType": "CLASS",
+            "gridEntries": [],
+            "backEntries": [
+              {
+                "type": "HOLIDAY",
+                "statusDetail": "NOT_BOOKABLE",
+                "shortName": "Ferien2",
+                "longName": "20.12.2025-20.12.2025",
+                "start": "2026-12-23T00:00",
+                "end": "2026-12-23T23:59:59"
+              }
+            ],
+            "dayEntries": []
+          },
+          {
+            "date": "2026-12-25",
+            "resourceType": "CLASS",
+            "gridEntries": [],
+            "backEntries": [
+              {
+                "type": "HOLIDAY",
+                "statusDetail": "NOT_BOOKABLE",
+                "shortName": "Ferien2",
+                "longName": "20.12.2025-20.12.2025",
+                "start": "2026-12-23T00:00",
+                "end": "2026-12-23T23:59:59"
+              }
+            ],
+            "dayEntries": []
+          }
+        ]
+      }
+    },
+    {
+      "name": "Lea",
+      "deviceId": "1f2e3d4c5b6a79880716253443526170",
+      "avatar": "L",
+      "accent": "#10b981",
+      "messagesEntity": "calendar.lea_untis_prufungen",
+      "timetable": {
+        "format": 1,
+        "errors": [],
+        "days": [
+          {
+            "date": "2026-12-21",
+            "resourceType": "CLASS",
+            "gridEntries": [
+              {
+                "ids": [
+                  1691830,
+                  1691833
+                ],
+                "duration": {
+                  "start": "2026-12-21T07:45:00.000+01:00",
+                  "end": "2026-12-21T09:15:00.000+01:00"
+                },
+                "type": "EXAM",
+                "status": "REGULAR",
+                "statusDetail": null,
+                "name": null,
+                "layoutStartPosition": 0,
+                "layoutWidth": 1000,
+                "color": "2feecb",
+                "notesAll": null,
+                "icons": [],
+                "texts": [
+                  {
+                    "type": "LESSON_INFO",
+                    "text": "KA Mathe KA 2"
+                  }
+                ],
+                "lessonText": null,
+                "lessonInfo": "KA Mathe KA 2",
+                "substitutionText": "",
+                "userName": null,
+                "moved": null,
+                "durationTotal": null,
+                "link": null,
+                "position1": [
+                  {
+                    "current": {
+                      "type": "TEACHER",
+                      "status": "REGULAR",
+                      "longName": "Weber",
+                      "shortName": "Weber",
+                      "displayName": "Weber",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position2": [
+                  {
+                    "current": {
+                      "type": "SUBJECT",
+                      "status": "REGULAR",
+                      "longName": "Mathematik",
+                      "shortName": "Mathe",
+                      "displayName": "Mathematik",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position3": [
+                  {
+                    "current": {
+                      "type": "ROOM",
+                      "status": "REGULAR",
+                      "longName": "Unterricht",
+                      "shortName": "Unter",
+                      "displayName": "Unterricht",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ]
+              },
+              {
+                "ids": [
+                  1701871,
+                  1701874
+                ],
+                "duration": {
+                  "start": "2026-12-21T09:30:00.000+01:00",
+                  "end": "2026-12-21T11:00:00.000+01:00"
+                },
+                "type": "NORMAL_TEACHING_PERIOD",
+                "status": "CHANGED",
+                "statusDetail": null,
+                "name": null,
+                "layoutStartPosition": 0,
+                "layoutWidth": 1000,
+                "color": "f6d832",
+                "notesAll": null,
+                "icons": [],
+                "texts": [],
+                "lessonText": null,
+                "lessonInfo": null,
+                "substitutionText": "",
+                "userName": null,
+                "moved": null,
+                "durationTotal": null,
+                "link": null,
+                "position1": [
+                  {
+                    "current": {
+                      "type": "TEACHER",
+                      "status": "ADDED",
+                      "longName": "Schulte",
+                      "shortName": "Schulte",
+                      "displayName": "Schulte",
+                      "displayNameLabel": null
+                    },
+                    "removed": {
+                      "type": "TEACHER",
+                      "status": "REMOVED",
+                      "longName": "Krüger",
+                      "shortName": "Krüger",
+                      "displayName": "Krüger",
+                      "displayNameLabel": null
+                    }
+                  }
+                ],
+                "position2": [
+                  {
+                    "current": {
+                      "type": "SUBJECT",
+                      "status": "REGULAR",
+                      "longName": "Physik",
+                      "shortName": "Physik",
+                      "displayName": "Physik",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position3": [
+                  {
+                    "current": {
+                      "type": "ROOM",
+                      "status": "REGULAR",
+                      "longName": "Physiksaal",
+                      "shortName": "Physi",
+                      "displayName": "Physiksaal",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ]
+              },
+              {
+                "ids": [
+                  1711267,
+                  1711270
+                ],
+                "duration": {
+                  "start": "2026-12-21T11:20:00.000+01:00",
+                  "end": "2026-12-21T12:50:00.000+01:00"
+                },
+                "type": "NORMAL_TEACHING_PERIOD",
+                "status": "CANCELLED",
+                "statusDetail": null,
+                "name": null,
+                "layoutStartPosition": 0,
+                "layoutWidth": 1000,
+                "color": "923672",
+                "notesAll": null,
+                "icons": [],
+                "texts": [],
+                "lessonText": null,
+                "lessonInfo": null,
+                "substitutionText": "",
+                "userName": null,
+                "moved": null,
+                "durationTotal": null,
+                "link": null,
+                "position1": [
+                  {
+                    "current": {
+                      "type": "TEACHER",
+                      "status": "REGULAR",
+                      "longName": "Fischer",
+                      "shortName": "Fischer",
+                      "displayName": "Fischer",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position2": [
+                  {
+                    "current": {
+                      "type": "SUBJECT",
+                      "status": "REGULAR",
+                      "longName": "Sport weiblich",
+                      "shortName": "Sport",
+                      "displayName": "Sport weiblich",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position3": [
+                  {
+                    "current": {
+                      "type": "ROOM",
+                      "status": "REGULAR",
+                      "longName": "Raum 101",
+                      "shortName": "Raum 101",
+                      "displayName": "Raum 101",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ]
+              },
+              {
+                "ids": [
+                  1739803,
+                  1739806,
+                  1779055
+                ],
+                "duration": {
+                  "start": "2026-12-21T13:35:00.000+01:00",
+                  "end": "2026-12-21T15:50:00.000+01:00"
+                },
+                "type": "NORMAL_TEACHING_PERIOD",
+                "status": "REGULAR",
+                "statusDetail": null,
+                "name": null,
+                "layoutStartPosition": 0,
+                "layoutWidth": 1000,
+                "color": "ff80ff",
+                "notesAll": null,
+                "icons": [],
+                "texts": [],
+                "lessonText": null,
+                "lessonInfo": null,
+                "substitutionText": "",
+                "userName": null,
+                "moved": null,
+                "durationTotal": null,
+                "link": null,
+                "position1": [
+                  {
+                    "current": {
+                      "type": "TEACHER",
+                      "status": "REGULAR",
+                      "longName": "Meier",
+                      "shortName": "Meier",
+                      "displayName": "Meier",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position2": [
+                  {
+                    "current": {
+                      "type": "SUBJECT",
+                      "status": "REGULAR",
+                      "longName": "Alltagskultur, Ernährung, Soziales1",
+                      "shortName": "AES",
+                      "displayName": "Alltagskultur, Ernährung, Soziales1",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position3": [
+                  {
+                    "current": {
+                      "type": "ROOM",
+                      "status": "REGULAR",
+                      "longName": "Küche",
+                      "shortName": "Küche",
+                      "displayName": "Küche",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ]
+              }
+            ],
+            "backEntries": [],
+            "dayEntries": []
+          },
+          {
+            "date": "2026-12-22",
+            "resourceType": "CLASS",
+            "gridEntries": [
+              {
+                "ids": [
+                  1600011
+                ],
+                "duration": {
+                  "start": "2026-12-22T07:45:00.000+01:00",
+                  "end": "2026-12-22T11:00:00.000+01:00"
+                },
+                "type": "EVENT",
+                "status": "CHANGED",
+                "statusDetail": null,
+                "name": null,
+                "layoutStartPosition": 0,
+                "layoutWidth": 1000,
+                "color": "4a91c4",
+                "notesAll": null,
+                "icons": [],
+                "texts": [],
+                "lessonText": null,
+                "lessonInfo": null,
+                "substitutionText": "",
+                "userName": null,
+                "moved": null,
+                "durationTotal": null,
+                "link": null,
+                "position1": [
+                  {
+                    "current": {
+                      "type": "TEACHER",
+                      "status": "REGULAR",
+                      "longName": "Hartmann",
+                      "shortName": "Hartmann",
+                      "displayName": "Hartmann",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position2": [
+                  {
+                    "current": {
+                      "type": "SUBJECT",
+                      "status": "REGULAR",
+                      "longName": "Individuelles Gemeinsames Lernen",
+                      "shortName": "Indiv",
+                      "displayName": "Individuelles Gemeinsames Lernen",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position3": [
+                  {
+                    "current": {
+                      "type": "ROOM",
+                      "status": "ADDED",
+                      "longName": "Biologiesaal 1",
+                      "shortName": "Biolo",
+                      "displayName": "Biologiesaal 1",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ]
+              },
+              {
+                "ids": [
+                  1600012
+                ],
+                "duration": {
+                  "start": "2026-12-22T07:45:00.000+01:00",
+                  "end": "2026-12-22T09:15:00.000+01:00"
+                },
+                "type": "NORMAL_TEACHING_PERIOD",
+                "status": "CANCELLED",
+                "statusDetail": null,
+                "name": null,
+                "layoutStartPosition": 0,
+                "layoutWidth": 1000,
+                "color": "4a91c4",
+                "notesAll": null,
+                "icons": [],
+                "texts": [],
+                "lessonText": null,
+                "lessonInfo": null,
+                "substitutionText": "",
+                "userName": null,
+                "moved": null,
+                "durationTotal": null,
+                "link": null,
+                "position1": [
+                  {
+                    "current": {
+                      "type": "TEACHER",
+                      "status": "REGULAR",
+                      "longName": "Sommer",
+                      "shortName": "Sommer",
+                      "displayName": "Sommer",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position2": [
+                  {
+                    "current": {
+                      "type": "SUBJECT",
+                      "status": "REGULAR",
+                      "longName": "Englisch",
+                      "shortName": "Englisch",
+                      "displayName": "Englisch",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position3": [
+                  {
+                    "current": {
+                      "type": "ROOM",
+                      "status": "REGULAR",
+                      "longName": "Unterricht",
+                      "shortName": "Unter",
+                      "displayName": "Unterricht",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ]
+              },
+              {
+                "ids": [
+                  1600013
+                ],
+                "duration": {
+                  "start": "2026-12-22T09:30:00.000+01:00",
+                  "end": "2026-12-22T11:00:00.000+01:00"
+                },
+                "type": "NORMAL_TEACHING_PERIOD",
+                "status": "CANCELLED",
+                "statusDetail": null,
+                "name": null,
+                "layoutStartPosition": 0,
+                "layoutWidth": 1000,
+                "color": "4a91c4",
+                "notesAll": null,
+                "icons": [],
+                "texts": [],
+                "lessonText": null,
+                "lessonInfo": null,
+                "substitutionText": "",
+                "userName": null,
+                "moved": null,
+                "durationTotal": null,
+                "link": null,
+                "position1": [
+                  {
+                    "current": {
+                      "type": "TEACHER",
+                      "status": "REGULAR",
+                      "longName": "Hartmann",
+                      "shortName": "Hartmann",
+                      "displayName": "Hartmann",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position2": [
+                  {
+                    "current": {
+                      "type": "SUBJECT",
+                      "status": "REGULAR",
+                      "longName": "Biologie",
+                      "shortName": "Biologie",
+                      "displayName": "Biologie",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position3": [
+                  {
+                    "current": {
+                      "type": "ROOM",
+                      "status": "REGULAR",
+                      "longName": "Biologiesaal 1",
+                      "shortName": "Biolo",
+                      "displayName": "Biologiesaal 1",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ]
+              },
+              {
+                "ids": [
+                  1600014
+                ],
+                "duration": {
+                  "start": "2026-12-22T11:20:00.000+01:00",
+                  "end": "2026-12-22T12:50:00.000+01:00"
+                },
+                "type": "NORMAL_TEACHING_PERIOD",
+                "status": "CANCELLED",
+                "statusDetail": null,
+                "name": null,
+                "layoutStartPosition": 0,
+                "layoutWidth": 1000,
+                "color": "4a91c4",
+                "notesAll": null,
+                "icons": [],
+                "texts": [],
+                "lessonText": null,
+                "lessonInfo": null,
+                "substitutionText": "",
+                "userName": null,
+                "moved": null,
+                "durationTotal": null,
+                "link": null,
+                "position1": [
+                  {
+                    "current": {
+                      "type": "TEACHER",
+                      "status": "REGULAR",
+                      "longName": "Sommer",
+                      "shortName": "Sommer",
+                      "displayName": "Sommer",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position2": [
+                  {
+                    "current": {
+                      "type": "SUBJECT",
+                      "status": "REGULAR",
+                      "longName": "Religion evangelisch",
+                      "shortName": "Relig",
+                      "displayName": "Religion evangelisch",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position3": [
+                  {
+                    "current": {
+                      "type": "ROOM",
+                      "status": "REGULAR",
+                      "longName": "Unterricht",
+                      "shortName": "Unter",
+                      "displayName": "Unterricht",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ]
+              },
+              {
+                "ids": [
+                  1600015
+                ],
+                "duration": {
+                  "start": "2026-12-22T13:35:00.000+01:00",
+                  "end": "2026-12-22T15:05:00.000+01:00"
+                },
+                "type": "NORMAL_TEACHING_PERIOD",
+                "status": "CANCELLED",
+                "statusDetail": null,
+                "name": null,
+                "layoutStartPosition": 0,
+                "layoutWidth": 1000,
+                "color": "4a91c4",
+                "notesAll": null,
+                "icons": [],
+                "texts": [],
+                "lessonText": null,
+                "lessonInfo": null,
+                "substitutionText": "",
+                "userName": null,
+                "moved": null,
+                "durationTotal": null,
+                "link": null,
+                "position1": [
+                  {
+                    "current": {
+                      "type": "TEACHER",
+                      "status": "REGULAR",
+                      "longName": "Seidel",
+                      "shortName": "Seidel",
+                      "displayName": "Seidel",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position2": [
+                  {
+                    "current": {
+                      "type": "SUBJECT",
+                      "status": "REGULAR",
+                      "longName": "Engagement und Verantwortung",
+                      "shortName": "Engag",
+                      "displayName": "Engagement und Verantwortung",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position3": [
+                  {
+                    "current": {
+                      "type": "ROOM",
+                      "status": "REGULAR",
+                      "longName": "Unterricht",
+                      "shortName": "Unter",
+                      "displayName": "Unterricht",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ]
+              }
+            ],
+            "backEntries": [],
+            "dayEntries": []
+          },
+          {
+            "date": "2026-12-23",
+            "resourceType": "CLASS",
+            "gridEntries": [],
+            "backEntries": [
+              {
+                "type": "HOLIDAY",
+                "statusDetail": "NOT_BOOKABLE",
+                "shortName": "Weihnachten",
+                "longName": "Weihnachtsferien",
+                "start": "2026-12-23T00:00",
+                "end": "2026-12-23T23:59:59"
+              }
+            ],
+            "dayEntries": []
+          },
+          {
+            "date": "2026-12-24",
+            "resourceType": "CLASS",
+            "gridEntries": [],
+            "backEntries": [
+              {
+                "type": "HOLIDAY",
+                "statusDetail": "NOT_BOOKABLE",
+                "shortName": "Weihnachten",
+                "longName": "Weihnachtsferien",
+                "start": "2026-12-23T00:00",
+                "end": "2026-12-23T23:59:59"
+              }
+            ],
+            "dayEntries": []
+          },
+          {
+            "date": "2026-12-25",
+            "resourceType": "CLASS",
+            "gridEntries": [],
+            "backEntries": [
+              {
+                "type": "HOLIDAY",
+                "statusDetail": "NOT_BOOKABLE",
+                "shortName": "Weihnachten",
+                "longName": "Weihnachtsferien",
+                "start": "2026-12-23T00:00",
+                "end": "2026-12-23T23:59:59"
+              }
+            ],
+            "dayEntries": []
+          }
+        ]
+      }
+    },
+    {
+      "name": "Jonas",
+      "deviceId": "9e8d7c6b5a4938271605142332415060",
+      "avatar": "J",
+      "accent": "#8b5cf6",
+      "messagesEntity": "calendar.jonas_untis_prufungen",
+      "timetable": {
+        "format": 1,
+        "errors": [],
+        "days": [
+          {
+            "date": "2026-12-21",
+            "resourceType": "CLASS",
+            "gridEntries": [
+              {
+                "ids": [
+                  1600016
+                ],
+                "duration": {
+                  "start": "2026-12-21T07:55:00.000+01:00",
+                  "end": "2026-12-21T09:25:00.000+01:00"
+                },
+                "type": "NORMAL_TEACHING_PERIOD",
+                "status": "REGULAR",
+                "statusDetail": null,
+                "name": null,
+                "layoutStartPosition": 0,
+                "layoutWidth": 1000,
+                "color": "4a91c4",
+                "notesAll": null,
+                "icons": [],
+                "texts": [],
+                "lessonText": null,
+                "lessonInfo": null,
+                "substitutionText": "",
+                "userName": null,
+                "moved": null,
+                "durationTotal": null,
+                "link": null,
+                "position1": [
+                  {
+                    "current": {
+                      "type": "TEACHER",
+                      "status": "REGULAR",
+                      "longName": "Wolf",
+                      "shortName": "Wolf",
+                      "displayName": "Wolf",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position2": [
+                  {
+                    "current": {
+                      "type": "SUBJECT",
+                      "status": "REGULAR",
+                      "longName": "Chemie",
+                      "shortName": "Chemie",
+                      "displayName": "Chemie",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position3": [
+                  {
+                    "current": {
+                      "type": "ROOM",
+                      "status": "REGULAR",
+                      "longName": "Raum 335",
+                      "shortName": "Raum 335",
+                      "displayName": "Raum 335",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ]
+              },
+              {
+                "ids": [
+                  1600017
+                ],
+                "duration": {
+                  "start": "2026-12-21T09:40:00.000+01:00",
+                  "end": "2026-12-21T11:10:00.000+01:00"
+                },
+                "type": "NORMAL_TEACHING_PERIOD",
+                "status": "REGULAR",
+                "statusDetail": null,
+                "name": null,
+                "layoutStartPosition": 0,
+                "layoutWidth": 1000,
+                "color": "4a91c4",
+                "notesAll": null,
+                "icons": [],
+                "texts": [],
+                "lessonText": null,
+                "lessonInfo": null,
+                "substitutionText": "",
+                "userName": null,
+                "moved": null,
+                "durationTotal": null,
+                "link": null,
+                "position1": [
+                  {
+                    "current": {
+                      "type": "TEACHER",
+                      "status": "REGULAR",
+                      "longName": "Lang",
+                      "shortName": "Lang",
+                      "displayName": "Lang",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position2": [
+                  {
+                    "current": {
+                      "type": "SUBJECT",
+                      "status": "REGULAR",
+                      "longName": "Technik",
+                      "shortName": "Technik",
+                      "displayName": "Technik",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position3": [
+                  {
+                    "current": {
+                      "type": "ROOM",
+                      "status": "REGULAR",
+                      "longName": "Raum 102",
+                      "shortName": "Raum 102",
+                      "displayName": "Raum 102",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ]
+              },
+              {
+                "ids": [
+                  1600018
+                ],
+                "duration": {
+                  "start": "2026-12-21T11:30:00.000+01:00",
+                  "end": "2026-12-21T13:00:00.000+01:00"
+                },
+                "type": "NORMAL_TEACHING_PERIOD",
+                "status": "REGULAR",
+                "statusDetail": null,
+                "name": null,
+                "layoutStartPosition": 0,
+                "layoutWidth": 1000,
+                "color": "4a91c4",
+                "notesAll": null,
+                "icons": [],
+                "texts": [],
+                "lessonText": null,
+                "lessonInfo": null,
+                "substitutionText": "",
+                "userName": null,
+                "moved": null,
+                "durationTotal": null,
+                "link": null,
+                "position1": [
+                  {
+                    "current": {
+                      "type": "TEACHER",
+                      "status": "REGULAR",
+                      "longName": "Neumann",
+                      "shortName": "Neumann",
+                      "displayName": "Neumann",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position2": [
+                  {
+                    "current": {
+                      "type": "SUBJECT",
+                      "status": "REGULAR",
+                      "longName": "Englisch",
+                      "shortName": "Englisch",
+                      "displayName": "Englisch",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position3": [
+                  {
+                    "current": {
+                      "type": "ROOM",
+                      "status": "REGULAR",
+                      "longName": "Raum 102",
+                      "shortName": "Raum 102",
+                      "displayName": "Raum 102",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ]
+              },
+              {
+                "ids": [
+                  1600019
+                ],
+                "duration": {
+                  "start": "2026-12-21T13:45:00.000+01:00",
+                  "end": "2026-12-21T15:15:00.000+01:00"
+                },
+                "type": "NORMAL_TEACHING_PERIOD",
+                "status": "REGULAR",
+                "statusDetail": null,
+                "name": null,
+                "layoutStartPosition": 0,
+                "layoutWidth": 1000,
+                "color": "4a91c4",
+                "notesAll": null,
+                "icons": [],
+                "texts": [],
+                "lessonText": null,
+                "lessonInfo": null,
+                "substitutionText": "",
+                "userName": null,
+                "moved": null,
+                "durationTotal": null,
+                "link": null,
+                "position1": [
+                  {
+                    "current": {
+                      "type": "TEACHER",
+                      "status": "REGULAR",
+                      "longName": "Berger",
+                      "shortName": "Berger",
+                      "displayName": "Berger",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position2": [
+                  {
+                    "current": {
+                      "type": "SUBJECT",
+                      "status": "REGULAR",
+                      "longName": "Spanisch N",
+                      "shortName": "Spani",
+                      "displayName": "Spanisch N",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position3": [
+                  {
+                    "current": {
+                      "type": "ROOM",
+                      "status": "REGULAR",
+                      "longName": "Raum 102",
+                      "shortName": "Raum 102",
+                      "displayName": "Raum 102",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ]
+              }
+            ],
+            "backEntries": [],
+            "dayEntries": []
+          },
+          {
+            "date": "2026-12-22",
+            "resourceType": "CLASS",
+            "gridEntries": [
+              {
+                "ids": [
+                  1600020
+                ],
+                "duration": {
+                  "start": "2026-12-22T07:55:00.000+01:00",
+                  "end": "2026-12-22T08:40:00.000+01:00"
+                },
+                "type": "EXAM",
+                "status": "REGULAR",
+                "statusDetail": null,
+                "name": null,
+                "layoutStartPosition": 0,
+                "layoutWidth": 1000,
+                "color": "4a91c4",
+                "notesAll": null,
+                "icons": [],
+                "texts": [
+                  {
+                    "type": "LESSON_INFO",
+                    "text": "Abgabe tv"
+                  }
+                ],
+                "lessonText": null,
+                "lessonInfo": "Abgabe tv",
+                "substitutionText": "",
+                "userName": null,
+                "moved": null,
+                "durationTotal": null,
+                "link": null,
+                "position1": [
+                  {
+                    "current": {
+                      "type": "TEACHER",
+                      "status": "REGULAR",
+                      "longName": "Peters",
+                      "shortName": "Peters",
+                      "displayName": "Peters",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position2": [
+                  {
+                    "current": {
+                      "type": "SUBJECT",
+                      "status": "REGULAR",
+                      "longName": "Textverarbeitung",
+                      "shortName": "Textv",
+                      "displayName": "Textverarbeitung",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position3": [
+                  {
+                    "current": {
+                      "type": "ROOM",
+                      "status": "REGULAR",
+                      "longName": "Raum 102",
+                      "shortName": "Raum 102",
+                      "displayName": "Raum 102",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ]
+              },
+              {
+                "ids": [
+                  1600021
+                ],
+                "duration": {
+                  "start": "2026-12-22T08:40:00.000+01:00",
+                  "end": "2026-12-22T09:25:00.000+01:00"
+                },
+                "type": "NORMAL_TEACHING_PERIOD",
+                "status": "REGULAR",
+                "statusDetail": null,
+                "name": null,
+                "layoutStartPosition": 0,
+                "layoutWidth": 1000,
+                "color": "4a91c4",
+                "notesAll": null,
+                "icons": [],
+                "texts": [
+                  {
+                    "type": "LESSON_INFO",
+                    "text": "1.Halbjahr"
+                  }
+                ],
+                "lessonText": null,
+                "lessonInfo": "1.Halbjahr",
+                "substitutionText": "",
+                "userName": null,
+                "moved": null,
+                "durationTotal": null,
+                "link": null,
+                "position1": [
+                  {
+                    "current": {
+                      "type": "TEACHER",
+                      "status": "REGULAR",
+                      "longName": "Peters",
+                      "shortName": "Peters",
+                      "displayName": "Peters",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position2": [
+                  {
+                    "current": {
+                      "type": "SUBJECT",
+                      "status": "REGULAR",
+                      "longName": "Textverarbeitung",
+                      "shortName": "Textv",
+                      "displayName": "Textverarbeitung",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position3": [
+                  {
+                    "current": {
+                      "type": "ROOM",
+                      "status": "REGULAR",
+                      "longName": "Raum 102",
+                      "shortName": "Raum 102",
+                      "displayName": "Raum 102",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ]
+              },
+              {
+                "ids": [
+                  1600022
+                ],
+                "duration": {
+                  "start": "2026-12-22T09:40:00.000+01:00",
+                  "end": "2026-12-22T11:10:00.000+01:00"
+                },
+                "type": "EVENT",
+                "status": "CHANGED",
+                "statusDetail": null,
+                "name": null,
+                "layoutStartPosition": 0,
+                "layoutWidth": 1000,
+                "color": "4a91c4",
+                "notesAll": null,
+                "icons": [],
+                "texts": [
+                  {
+                    "type": "LESSON_INFO",
+                    "text": "Klassenlehrerstunde"
+                  }
+                ],
+                "lessonText": null,
+                "lessonInfo": "Klassenlehrerstunde",
+                "substitutionText": "",
+                "userName": null,
+                "moved": null,
+                "durationTotal": null,
+                "link": null,
+                "position1": [
+                  {
+                    "current": {
+                      "type": "ROOM",
+                      "status": "ADDED",
+                      "longName": "Raum 102",
+                      "shortName": "Raum 102",
+                      "displayName": "Raum 102",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position2": [
+                  {
+                    "current": {
+                      "type": "INFO",
+                      "status": "REGULAR",
+                      "longName": "Klassenlehrerstunde",
+                      "shortName": "Klass",
+                      "displayName": "Klassenlehrerstunde",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position3": [
+                  {
+                    "current": {
+                      "type": "CLASS",
+                      "status": "REGULAR",
+                      "longName": "10a",
+                      "shortName": "10a",
+                      "displayName": "10a",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ]
+              },
+              {
+                "ids": [
+                  1600023
+                ],
+                "duration": {
+                  "start": "2026-12-22T09:40:00.000+01:00",
+                  "end": "2026-12-22T11:10:00.000+01:00"
+                },
+                "type": "NORMAL_TEACHING_PERIOD",
+                "status": "CANCELLED",
+                "statusDetail": null,
+                "name": null,
+                "layoutStartPosition": 0,
+                "layoutWidth": 1000,
+                "color": "4a91c4",
+                "notesAll": null,
+                "icons": [],
+                "texts": [],
+                "lessonText": null,
+                "lessonInfo": null,
+                "substitutionText": "",
+                "userName": null,
+                "moved": null,
+                "durationTotal": null,
+                "link": null,
+                "position1": [
+                  {
+                    "current": {
+                      "type": "TEACHER",
+                      "status": "REGULAR",
+                      "longName": "Vogel",
+                      "shortName": "Vogel",
+                      "displayName": "Vogel",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position2": [
+                  {
+                    "current": {
+                      "type": "SUBJECT",
+                      "status": "REGULAR",
+                      "longName": "Sport",
+                      "shortName": "Sport",
+                      "displayName": "Sport",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position3": [
+                  {
+                    "current": {
+                      "type": "ROOM",
+                      "status": "REGULAR",
+                      "longName": "Gebäude B",
+                      "shortName": "Gebäu",
+                      "displayName": "Gebäude B",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ]
+              },
+              {
+                "ids": [
+                  1600024
+                ],
+                "duration": {
+                  "start": "2026-12-22T11:30:00.000+01:00",
+                  "end": "2026-12-22T23:59:00.000+01:00"
+                },
+                "type": "EVENT",
+                "status": "CHANGED",
+                "statusDetail": null,
+                "name": null,
+                "layoutStartPosition": 0,
+                "layoutWidth": 1000,
+                "color": "4a91c4",
+                "notesAll": null,
+                "icons": [],
+                "texts": [
+                  {
+                    "type": "LESSON_INFO",
+                    "text": "Schöne Weihnachten und einen guten Rutsch!"
+                  }
+                ],
+                "lessonText": null,
+                "lessonInfo": "Schöne Weihnachten und einen guten Rutsch!",
+                "substitutionText": "",
+                "userName": null,
+                "moved": null,
+                "durationTotal": null,
+                "link": null,
+                "position1": [
+                  {
+                    "current": {
+                      "type": "INFO",
+                      "status": "REGULAR",
+                      "longName": "Schöne Weihnachten und einen guten Rutsch!",
+                      "shortName": "Schön",
+                      "displayName": "Schöne Weihnachten und einen guten Rutsch!",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position2": [
+                  {
+                    "current": {
+                      "type": "CLASS",
+                      "status": "REGULAR",
+                      "longName": "10a",
+                      "shortName": "10a",
+                      "displayName": "10a",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position3": [
+                  {
+                    "current": {
+                      "type": "CLASS",
+                      "status": "REGULAR",
+                      "longName": "10b",
+                      "shortName": "10b",
+                      "displayName": "10b",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position4": [
+                  {
+                    "current": {
+                      "type": "CLASS",
+                      "status": "REGULAR",
+                      "longName": "10c",
+                      "shortName": "10c",
+                      "displayName": "10c",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ]
+              },
+              {
+                "ids": [
+                  1600025
+                ],
+                "duration": {
+                  "start": "2026-12-22T11:30:00.000+01:00",
+                  "end": "2026-12-22T13:00:00.000+01:00"
+                },
+                "type": "NORMAL_TEACHING_PERIOD",
+                "status": "CANCELLED",
+                "statusDetail": null,
+                "name": null,
+                "layoutStartPosition": 0,
+                "layoutWidth": 1000,
+                "color": "4a91c4",
+                "notesAll": null,
+                "icons": [],
+                "texts": [],
+                "lessonText": null,
+                "lessonInfo": null,
+                "substitutionText": "",
+                "userName": null,
+                "moved": null,
+                "durationTotal": null,
+                "link": null,
+                "position1": [
+                  {
+                    "current": {
+                      "type": "TEACHER",
+                      "status": "REGULAR",
+                      "longName": "Kaiser",
+                      "shortName": "Kaiser",
+                      "displayName": "Kaiser",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position2": [
+                  {
+                    "current": {
+                      "type": "SUBJECT",
+                      "status": "REGULAR",
+                      "longName": "Religionslehre",
+                      "shortName": "Relig",
+                      "displayName": "Religionslehre",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position3": [
+                  {
+                    "current": {
+                      "type": "ROOM",
+                      "status": "REGULAR",
+                      "longName": "Raum 102",
+                      "shortName": "Raum 102",
+                      "displayName": "Raum 102",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ]
+              }
+            ],
+            "backEntries": [],
+            "dayEntries": []
+          },
+          {
+            "date": "2026-12-23",
+            "resourceType": "CLASS",
+            "gridEntries": [
+              {
+                "ids": [
+                  1600026
+                ],
+                "duration": {
+                  "start": "2026-12-23T00:00:00.000+01:00",
+                  "end": "2026-12-23T23:59:00.000+01:00"
+                },
+                "type": "EVENT",
+                "status": "CHANGED",
+                "statusDetail": null,
+                "name": null,
+                "layoutStartPosition": 0,
+                "layoutWidth": 1000,
+                "color": "4a91c4",
+                "notesAll": null,
+                "icons": [],
+                "texts": [
+                  {
+                    "type": "LESSON_INFO",
+                    "text": "Schöne Weihnachten und einen guten Rutsch!"
+                  }
+                ],
+                "lessonText": null,
+                "lessonInfo": "Schöne Weihnachten und einen guten Rutsch!",
+                "substitutionText": "",
+                "userName": null,
+                "moved": null,
+                "durationTotal": null,
+                "link": null,
+                "position1": [
+                  {
+                    "current": {
+                      "type": "INFO",
+                      "status": "REGULAR",
+                      "longName": "Schöne Weihnachten und einen guten Rutsch!",
+                      "shortName": "Schön",
+                      "displayName": "Schöne Weihnachten und einen guten Rutsch!",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position2": [
+                  {
+                    "current": {
+                      "type": "CLASS",
+                      "status": "REGULAR",
+                      "longName": "10a",
+                      "shortName": "10a",
+                      "displayName": "10a",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position3": [
+                  {
+                    "current": {
+                      "type": "CLASS",
+                      "status": "REGULAR",
+                      "longName": "10b",
+                      "shortName": "10b",
+                      "displayName": "10b",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position4": [
+                  {
+                    "current": {
+                      "type": "CLASS",
+                      "status": "REGULAR",
+                      "longName": "10c",
+                      "shortName": "10c",
+                      "displayName": "10c",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ]
+              }
+            ],
+            "backEntries": [
+              {
+                "type": "HOLIDAY",
+                "statusDetail": "NOT_BOOKABLE",
+                "shortName": "Ferien2",
+                "longName": "23.12.2026-10.1.2027",
+                "start": "2026-12-23T00:00",
+                "end": "2026-12-23T23:59:59"
+              }
+            ],
+            "dayEntries": []
+          },
+          {
+            "date": "2026-12-24",
+            "resourceType": "CLASS",
+            "gridEntries": [
+              {
+                "ids": [
+                  1600027
+                ],
+                "duration": {
+                  "start": "2026-12-24T00:00:00.000+01:00",
+                  "end": "2026-12-24T23:59:00.000+01:00"
+                },
+                "type": "EVENT",
+                "status": "CHANGED",
+                "statusDetail": null,
+                "name": null,
+                "layoutStartPosition": 0,
+                "layoutWidth": 1000,
+                "color": "4a91c4",
+                "notesAll": null,
+                "icons": [],
+                "texts": [
+                  {
+                    "type": "LESSON_INFO",
+                    "text": "Schöne Weihnachten und einen guten Rutsch!"
+                  }
+                ],
+                "lessonText": null,
+                "lessonInfo": "Schöne Weihnachten und einen guten Rutsch!",
+                "substitutionText": "",
+                "userName": null,
+                "moved": null,
+                "durationTotal": null,
+                "link": null,
+                "position1": [
+                  {
+                    "current": {
+                      "type": "INFO",
+                      "status": "REGULAR",
+                      "longName": "Schöne Weihnachten und einen guten Rutsch!",
+                      "shortName": "Schön",
+                      "displayName": "Schöne Weihnachten und einen guten Rutsch!",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position2": [
+                  {
+                    "current": {
+                      "type": "CLASS",
+                      "status": "REGULAR",
+                      "longName": "10a",
+                      "shortName": "10a",
+                      "displayName": "10a",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position3": [
+                  {
+                    "current": {
+                      "type": "CLASS",
+                      "status": "REGULAR",
+                      "longName": "10b",
+                      "shortName": "10b",
+                      "displayName": "10b",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position4": [
+                  {
+                    "current": {
+                      "type": "CLASS",
+                      "status": "REGULAR",
+                      "longName": "10c",
+                      "shortName": "10c",
+                      "displayName": "10c",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ]
+              }
+            ],
+            "backEntries": [
+              {
+                "type": "HOLIDAY",
+                "statusDetail": "NOT_BOOKABLE",
+                "shortName": "Ferien2",
+                "longName": "23.12.2026-10.1.2027",
+                "start": "2026-12-23T00:00",
+                "end": "2026-12-23T23:59:59"
+              }
+            ],
+            "dayEntries": []
+          },
+          {
+            "date": "2026-12-25",
+            "resourceType": "CLASS",
+            "gridEntries": [
+              {
+                "ids": [
+                  1600028
+                ],
+                "duration": {
+                  "start": "2026-12-25T00:00:00.000+01:00",
+                  "end": "2026-12-25T23:59:00.000+01:00"
+                },
+                "type": "EVENT",
+                "status": "CHANGED",
+                "statusDetail": null,
+                "name": null,
+                "layoutStartPosition": 0,
+                "layoutWidth": 1000,
+                "color": "4a91c4",
+                "notesAll": null,
+                "icons": [],
+                "texts": [
+                  {
+                    "type": "LESSON_INFO",
+                    "text": "Schöne Weihnachten und einen guten Rutsch!"
+                  }
+                ],
+                "lessonText": null,
+                "lessonInfo": "Schöne Weihnachten und einen guten Rutsch!",
+                "substitutionText": "",
+                "userName": null,
+                "moved": null,
+                "durationTotal": null,
+                "link": null,
+                "position1": [
+                  {
+                    "current": {
+                      "type": "INFO",
+                      "status": "REGULAR",
+                      "longName": "Schöne Weihnachten und einen guten Rutsch!",
+                      "shortName": "Schön",
+                      "displayName": "Schöne Weihnachten und einen guten Rutsch!",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position2": [
+                  {
+                    "current": {
+                      "type": "CLASS",
+                      "status": "REGULAR",
+                      "longName": "10a",
+                      "shortName": "10a",
+                      "displayName": "10a",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position3": [
+                  {
+                    "current": {
+                      "type": "CLASS",
+                      "status": "REGULAR",
+                      "longName": "10b",
+                      "shortName": "10b",
+                      "displayName": "10b",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ],
+                "position4": [
+                  {
+                    "current": {
+                      "type": "CLASS",
+                      "status": "REGULAR",
+                      "longName": "10c",
+                      "shortName": "10c",
+                      "displayName": "10c",
+                      "displayNameLabel": null
+                    },
+                    "removed": null
+                  }
+                ]
+              }
+            ],
+            "backEntries": [
+              {
+                "type": "HOLIDAY",
+                "statusDetail": "NOT_BOOKABLE",
+                "shortName": "Ferien2",
+                "longName": "23.12.2026-10.1.2027",
+                "start": "2026-12-23T00:00",
+                "end": "2026-12-23T23:59:59"
+              }
+            ],
+            "dayEntries": []
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+# dependencies (bun install)
+node_modules
+
+# build caches
+.cache
+*.tsbuildinfo
+
+# coverage
+coverage
+*.lcov
+
+# logs
+logs
+*.log
+
+# local environment files
+.env
+.env.*
+!.env.example
+
+# editors / OS
+.idea
+.DS_Store

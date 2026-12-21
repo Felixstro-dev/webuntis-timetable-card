@@ -1,0 +1,51 @@
+{
+  "name": "webuntis-timetable-card",
+  "version": "1.2.0",
+  "description": "Home Assistant Lovelace custom card for a shared multi-child WebUntis timetable",
+  "type": "module",
+  "license": "MIT",
+  "main": "dist/webuntis-timetable-card.js",
+  "module": "dist/webuntis-timetable-card.js",
+  "files": [
+    "dist",
+    "hacs.json",
+    "README.md",
+    "examples"
+  ],
+  "keywords": [
+    "home-assistant",
+    "lovelace",
+    "custom-card",
+    "hacs",
+    "webuntis",
+    "timetable"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Felixstro-dev/webuntis-timetable-card.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Felixstro-dev/webuntis-timetable-card/issues"
+  },
+  "homepage": "https://github.com/Felixstro-dev/webuntis-timetable-card#readme",
+  "scripts": {
+    "dev": "vite build --watch",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "check": "bun run typecheck && bun run test",
+    "check:all": "bun run typecheck && bun run test:coverage && bun run build"
+  },
+  "dependencies": {
+    "lit": "^3.3.3"
+  },
+  "devDependencies": {
+    "@vitest/coverage-v8": "^5.1.2",
+    "happy-dom": "^21.0.4",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  }
+}
